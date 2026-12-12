@@ -1,0 +1,154 @@
+{
+  "source_shape": {
+    "rows": 37432,
+    "columns": 10
+  },
+  "source_columns": [
+    "INDEX",
+    "DATE",
+    "MONTHS",
+    "CUSTOMER",
+    "STYLE",
+    "SKU",
+    "SIZE",
+    "PCS",
+    "RATE",
+    "GROSS_AMT"
+  ],
+  "source_missing_values": {
+    "INDEX": 0,
+    "DATE": 1,
+    "MONTHS": 25,
+    "CUSTOMER": 1040,
+    "STYLE": 1040,
+    "SKU": 2474,
+    "SIZE": 1040,
+    "PCS": 1040,
+    "RATE": 1040,
+    "GROSS_AMT": 1040
+  },
+  "source_unique_counts": {
+    "DATE": 1326,
+    "MONTHS": 571,
+    "CUSTOMER": 172,
+    "STYLE": 1065,
+    "SKU": 4598,
+    "SIZE": 36
+  },
+  "source_row_class_counts": {
+    "valid_transaction": 36391,
+    "summary_or_stock": 1040,
+    "repeated_header": 1
+  },
+  "valid_transaction_count": 36391,
+  "malformed_transaction_count": 0,
+  "transaction_layout_counts": {
+    "original_sales_layout": 18635,
+    "sales_layout_with_stock": 17756
+  },
+  "missing_sku_count": 1434,
+  "missing_size_count": 17756,
+  "service_line_count": 508,
+  "product_line_count": 35883,
+  "malformed_missing_field_counts": {
+    "DATE": 0,
+    "CUSTOMER": 0,
+    "STYLE": 0,
+    "PCS": 0,
+    "RATE": 0,
+    "GROSS_AMT": 0
+  },
+  "date_range": {
+    "min": "2021-06-05",
+    "max": "2022-05-11"
+  },
+  "duplicate_candidate_count": 24356,
+  "gross_validation_counts": {
+    "within_tolerance": 20951,
+    "review_required": 15440
+  },
+  "outlier_counts": {
+    "PCS": 4997,
+    "RATE": 1564,
+    "GROSS_AMT": 2495
+  },
+  "numeric_summary": {
+    "PCS": {
+      "count": 36391.0,
+      "mean": 1.3531917232282706,
+      "std": 7.177534006574666,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1000.0
+    },
+    "RATE": {
+      "count": 36391.0,
+      "mean": 758.8868041548734,
+      "std": 894.5154162705899,
+      "min": 2.0,
+      "25%": 462.5,
+      "50%": 598.75,
+      "75%": 859.0,
+      "max": 57400.0
+    },
+    "GROSS_AMT": {
+      "count": 36391.0,
+      "mean": 906.3130221758126,
+      "std": 1023.7155789930715,
+      "min": 100.0,
+      "25%": 471.0,
+      "50%": 667.0,
+      "75%": 989.0,
+      "max": 57400.0
+    }
+  },
+  "numeric_correlations": {
+    "PCS": {
+      "PCS": 1.0,
+      "RATE": -0.015711419150784035,
+      "GROSS_AMT": 0.08438750939210281
+    },
+    "RATE": {
+      "PCS": -0.015711419150784035,
+      "RATE": 1.0,
+      "GROSS_AMT": 0.8639188434861291
+    },
+    "GROSS_AMT": {
+      "PCS": 0.08438750939210281,
+      "RATE": 0.8639188434861291,
+      "GROSS_AMT": 1.0
+    }
+  },
+  "processed_column_types": {
+    "SOURCE_ROW_NUMBER": "int64",
+    "SOURCE_INDEX": "str",
+    "SOURCE_LAYOUT": "object",
+    "DATE": "datetime64[us]",
+    "SOURCE_MONTH_LABEL": "str",
+    "CUSTOMER": "string",
+    "STYLE": "string",
+    "SKU": "string",
+    "SIZE": "string",
+    "PCS": "int64",
+    "RATE": "float64",
+    "GROSS_AMT": "float64",
+    "STOCK": "float64",
+    "MONTH": "string",
+    "EXPECTED_GROSS_AMT": "float64",
+    "GROSS_VARIANCE": "float64",
+    "GROSS_VALIDATION": "str",
+    "MONTH_LABEL_VALIDATION": "str",
+    "IS_SERVICE_LINE": "boolean",
+    "PRODUCT_PCS": "int64",
+    "DUPLICATE_CANDIDATE": "bool",
+    "MISSING_SKU": "bool",
+    "PCS_IQR_OUTLIER": "bool",
+    "RATE_IQR_OUTLIER": "bool",
+    "GROSS_AMT_IQR_OUTLIER": "bool"
+  },
+  "source_file": "International sale Report.csv",
+  "gross_review_tolerance": 1.0,
+  "records_removed": 0
+}
